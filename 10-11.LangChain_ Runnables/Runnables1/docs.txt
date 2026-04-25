@@ -1,0 +1,123 @@
+Proceedings of the 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS-2025)
+IEEE Xplore Part Number: CFP25AZ5-ART; ISBN: 979-8-3315-1250-7
+2025 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS) | 979-8-3315-1250-7/25/$31.00 ©2025 IEEE | DOI: 10.1109/ICSCDS65426.2025.11166962
+A Comprehensive Review of Artificial Intelligence 
+Approaches for Climate Change Prediction using 
+Remote Sensing Data 
+E.Loganathan, 
+Assistant Professor 
+Department of Computer 
+Applications, 
+K.S.R. College of Engineering, 
+Tiruchengode,India. 
+loksmca@gmail.com 
+P.Kalyanasundaram, 
+Professor, 
+Department of Information 
+Technology, 
+K.S.R. College of Engineering, 
+Tiruchengode,India. 
+pksnec@gmail.com 
+Naveen S, 
+Research Scholar 
+Department of Computer 
+Applications, 
+K.S.R. College ofEngineering, 
+Tiruchengode,India. 
+naveensmca2425@ksrce.ac.in 
+P.Anitha, 
+Professor 
+Department of Computer 
+Applications, 
+K.S.R. College of Engineering, 
+Tiruchengode,India. 
+hodmca@ksrce.ac.in 
+Abstract:The study examines the application of Artificial 
+Intelligence (AI) in the guise of Gated Recurrent Units (GRU) 
+for climate change prediction based on time-series data. To 
+make predictions more accurate, it compares GRU with other 
+deep learning methods and proves that GRU achieves an 
+accuracy rate of 0.87 compared to 0.76 by SVM. MATERIALS 
+AND METHODS Group 1 refers to the Support Vector Machine 
+(SVM) model with 26 samples, applied to predict climate 
+change, and it had an average F1-score of 0.75. Group 
+2 refers to the Gated Recurrent Unit (GRU) model, which 
+presented increased accuracy (0.87 vs. 0.76) and reduced mean 
+absolute error (MAE = 0.05 vs. 0.07 for SVM). The study is 
+conducted to compare other AI-driven climate forecasting 
+models using remote sensing data by incorporating data 
+collection, preprocessing, model training, model evaluation, and 
+hybrid model integration into the framework. According to the 
+result, GRU-based models are better than SVM in terms of 
+forecast accuracy (0.87 vs. 0.76) and modeling long-term 
+dependency. The GRU-CNN hybrid model also improves the 
+prediction accuracy, which reflects improved 
+extraction 
+capability. The study confirms that climate forecasting with AI
+based models, particularly GRU architecture-based models, is 
+more reliable and accurate. With a lower standard deviation 
+(SD = 0.06 as opposed to SVM's 0.08) and lower MAE (0.05 as 
+opposed to 0.07), GRU is a stable and efficient climate change 
+forecasting model. 
+KeywordClimate Change Prediction, Remote Sensing Data, 
+Accuracy, Prediction, Recall Climate Change, Sensing 
+Data,,performance. 
+A.Yoganathan, 
+Assistant Professor 
+Department of Computer 
+Applications, 
+K.S.R. College ofEngineering, 
+Tiruchengode,India. 
+a.yoganathan@ksrce.ac.in 
+R.Geetha, 
+Associate Professor, 
+Department of Computer 
+Applications, 
+K.S.R. College ofEngineering, 
+Tiruchengode,India. 
+geetha@ksrce.ac.in 
+of climate data. Numerous high-resolution climate data sets 
+are now accessible due to the quick development of sensors 
+for remote viewing, which presents new possibilities for 
+sophisticated predictive modeling[2]. Deep learning methods 
+in particular have become a potent tool for examining 
+intricate climatic trends thanks to artificial intelligence (AI). 
+Convolutional Neural Networks (CNNs), Transformers, and 
+Long Short-Term Memory (LSTM) networks are a few 
+examples of AI models that have shown great promise in 
+enhancing climate change prediction [3]. Among these, 
+recurrent neural networks (RNNs) variants known as gated 
+recurrent units (GRUs) have drawn interest because of how 
+well they handle sequential input. Processing time-series 
+climate data from remote sensing sources is a great fit for 
+GRU models since they efficiently handle computational 
+constraints and capture temporal connections [4]. A thorough 
+analysis of AI-based methods for predicting climate change 
+is presented in this work, with an emphasis on GRU models. 
+In addition to discussing hybrid techniques to improve 
+prediction accuracy, the paper assesses GRU's performance 
+in relation to other AI models and investigates the use of 
+remote sensing data in climate forecasting[5].This review 
+offers academics and policymakers useful insights for 
+creating AI-driven climate prediction models by examining 
+current approaches, datasets, and performance measures [6] . 
+The results are intended to support sustainable environmental 
+plans and more accurate climate risk assessment. 
+I. INTRODUCTION 
+A major worldwide issue, climate change affects ecosystems, 
+economics, and human livelihoods. As global temperatures 
+rise, extreme weather events become more frequent, and 
+climatic patterns change; accurate and trustworthy forecast 
+models are essential [1]. Though useful, computer 
+simulations and statistical techniques are the mainstays of 
+traditional climate forecasting techniques, which frequently 
+fail to manage the complexity and volume 
+II. RELATED WORK 
+The merged model significantly outperforms the individual 
+models, as evident in the high 94% accuracy, 96% precision, 
+92% recall, and 94% f1-score results. The integrated model is 
+an indispensable instrument in policy-making and adaptation 
+measures definition in the context of climate change, as 
+evidenced by its exceptional talent in tracking climate 
+variations, as emphasized by its 0.92 CRSI[7]. Future 
+projections with a medium greenhouse gas 

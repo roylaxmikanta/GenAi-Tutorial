@@ -1,0 +1,10 @@
+langchain-huggingface
+langchain-core
+langchain-community
+langchain-classic
+langchainhub
+duckduckgo-search
+ddgs
+requests
+jupyter
+ipykernel

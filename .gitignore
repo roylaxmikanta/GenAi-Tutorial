@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Nested git repos (standalone cloned repos, not submodules)
+Ollama-Youtube/
